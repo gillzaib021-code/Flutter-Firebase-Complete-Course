@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "731000190044",
+    "project_id": "complete-authentication-setup",
+    "storage_bucket": "complete-authentication-setup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731000190044:android:344d6222eeaf4916896299",
+        "android_client_info": {
+          "package_name": "com.example.complete_authentication_screen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiJFTVavRB3kHzfNNM9WUYp28TGzwPOls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
